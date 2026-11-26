@@ -1892,6 +1892,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 .footer-bottom a:hover { text-decoration: underline; }
 
 /* "Site realizat de AlpineWebDevs.com" in subsol: logo + usor in evidenta */
+.footer-bottom .footer-credit { margin-top: 8px; }
 .awd-credit { white-space: nowrap; font-weight: 600; text-decoration: none; text-underline-offset: 3px; }
 .awd-credit img { display: inline-block; width: 1.4em; height: 1.4em; margin: 0 .3em 0 .1em; vertical-align: -.4em; transition: transform .2s; }
 .awd-credit:hover, .awd-credit:focus-visible { text-decoration: underline; }
