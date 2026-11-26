@@ -1891,6 +1891,13 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 .footer-bottom a:hover { text-decoration: underline; }
 
+/* "Site realizat de AlpineWebDevs.com" in subsol: logo + usor in evidenta */
+.awd-credit { white-space: nowrap; font-weight: 600; text-decoration: none; text-underline-offset: 3px; }
+.awd-credit img { display: inline-block; width: 1.4em; height: 1.4em; margin: 0 .3em 0 .1em; vertical-align: -.4em; transition: transform .2s; }
+.awd-credit:hover, .awd-credit:focus-visible { text-decoration: underline; }
+.awd-credit:hover img, .awd-credit:focus-visible img { transform: scale(1.2); }
+@media (prefers-reduced-motion: reduce) { .awd-credit img { transition: none; } }
+
 @media (max-width: 768px) {
     .privacy-modal { padding: 1.5rem; max-height: 85vh; width: 95%; border-radius: 10px; }
     .privacy-modal h2 { font-size: 1.3rem; margin-bottom: 1rem; }
